@@ -1,0 +1,102 @@
+* {
+    font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+body {
+    background: linear-gradient(180deg, #262c30 0%, #1e2327 100%);
+    margin: 0px;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    background-color: #1f2428;
+    opacity: 0.7;
+    flex-wrap: wrap;
+}
+header h2 {
+    margin: 20px 0;
+}
+nav {
+    flex: 1;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    justify-content: center;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    transition: 
+    text-shadow 0.3s ease,
+    color 0.3s ease,
+    transform 0.25s ease;
+    display: inline-block;
+}
+nav ul li a:hover {
+    text-shadow: 0px 3px 3px black;
+    transform: scale(1.1);
+    color: #678c2e;
+}
+header h2 {
+    margin-top: 20px;
+    color: white;
+}
+a {
+    text-decoration: none;
+}
+#reg {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+#reg button {
+    margin-right: 5px;
+    background-color: #1f2428;
+    cursor: pointer;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    padding: 10px;
+    width: 70px;
+    transition: all 0.3s;
+}
+#reg button:hover {
+    transform: scale(1.1);
+    background-color: #32383d;
+}
+footer {
+    margin-top: 20px;
+    padding: 40px;
+    background-color: #1a1e21;
+    height: 300px;
+}
+footer h3 {
+    text-align: center;
+    color: rgb(203, 203, 203);
+}
+footer div {
+    display: flex;
+    justify-content: space-around;
+}
+footer div ul {
+    list-style: none;
+}
+footer div ul a {
+    color: rgb(132, 132, 132);
+    font-size: 20px;
+}
+footer p {
+    margin-top: 70px;
+    color: rgb(195, 195, 195);
+    font-size: 20px;
+    text-align: center;
+}

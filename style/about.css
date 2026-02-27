@@ -1,0 +1,138 @@
+main p {
+    margin-top: 70px;
+    color: rgb(167, 167, 167);
+    font-size: 20px;
+    text-align: center;
+}
+
+.sec {
+    display: flex;
+    margin: 50px 90px 0px 110px;
+    gap: 30px;
+    padding: 40px 30px 20px 50px;
+    border-radius: 15px;
+    background: 
+      linear-gradient(rgba(26, 30, 33, 0.5), rgba(26, 30, 33, 0.5)), 
+      url('../images/image\ copy.png') center/cover no-repeat;
+}
+
+.sec h1 {
+    font-size: 70px;
+    color: white;
+}
+.sec h2 {
+    font-size: 50px;
+    color: rgb(171, 171, 171);
+    margin-bottom: 0px;
+}
+.sec img {
+    margin: 50px;
+    border-radius: 15px;
+    opacity: 0%;
+}
+.sec p {
+    color: white;
+    font-size: 20px;
+    margin-top: 15px;
+    padding-top: 15px;
+}
+.abouttrack {
+    margin: 50px 90px 0px 110px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.abouttrack h1 {
+    text-align: center;
+    color: white;
+    font-size: 50px;
+}
+.track h2 {
+    color: rgb(199, 199, 199);
+    margin-left: 50px;
+}
+.track {
+    background-color: rgba(26, 30, 33, 0.3);
+    width: 500px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 5px 7px 7px #678c2e;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.track:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 35px 80px rgba(0, 0, 0, 0.8);
+}
+.track ul {
+    margin: 25px;
+    color: white;
+    font-size: 20px;
+}
+#motivation {
+    margin: 50px 90px 0px 110px;
+    padding: 30px 30px 0px 30px;
+    background-color: rgba(26, 30, 33, 0.3);
+    background: 
+      linear-gradient(rgba(26, 30, 33, 0.5), rgba(26, 30, 33, 0.5)), 
+      url('../images/jelmer-assink-gzeTjGu3b_k-unsplash.jpg') center/cover no-repeat;
+    display: flex;
+    gap: 30px;
+    border-radius: 15px;
+}
+#motivation h1 {
+    font-size: 70px;
+    color: white;
+}
+#motivation img {
+    opacity: 0%;
+    border-radius: 15px;
+    margin-left: 30px;
+}
+#motivation h2 {
+    color: white;
+}
+#motivation div img {
+    margin-top: 20px;
+}
+
+@media screen and (max-width: 1024px) {
+  .sec, .abouttrack, #motivation {
+    flex-direction: column;
+    margin: 30px 20px;
+    padding: 20px;
+  }
+  .sec h1 {
+    font-size: 50px;
+  }
+  .sec h2 {
+    font-size: 35px;
+  }
+  .abouttrack h1 {
+    font-size: 40px;
+  }
+  .track {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+  #motivation h1 {
+    font-size: 50px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .sec h1 {
+    font-size: 35px;
+  }
+  .sec h2 {
+    font-size: 25px;
+  }
+  #motivation h1 {
+    font-size: 30px;
+  }
+  .track h2 {
+    font-size: 16px;
+  }
+  .track ul {
+    font-size: 14px;
+  }
+}

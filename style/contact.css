@@ -1,0 +1,128 @@
+.contact-main {
+    margin-top: 60px;
+    padding-bottom: 100px;
+    color: rgb(215, 215, 215);
+}
+
+.contact-hero {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.contact-hero h1 {
+    font-size: 70px;
+    margin-bottom: 10px;
+}
+
+.contact-hero p {
+    font-size: 20px;
+    color: rgb(170, 170, 170);
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin: 0 100px;
+}
+
+.contact-form, .contact-info {
+    background-color: #1f2428;
+    padding: 40px;
+    border-radius: 25px;
+    width: 500px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.contact-form:hover, .contact-info:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 35px 80px rgba(0, 0, 0, 0.8);
+}
+
+.contact-form h2,
+.contact-info h2 {
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background-color: #32383d;
+    color: white;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid #678c2e;
+}
+
+.contact-btn {
+    background-color: #678c2e;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: #7aa937;
+    transform: scale(1.05);
+}
+
+.faq {
+    margin-top: 40px;
+}
+
+.faq h3 {
+    margin-bottom: 15px;
+}
+
+details {
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+details p {
+    color: rgb(170, 170, 170);
+    margin-top: 8px;
+}
+@media screen and (max-width: 1024px) {
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+    margin: 0 20px;
+  }
+  .contact-form, .contact-info {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .contact-hero h1 {
+    font-size: 35px;
+  }
+  .contact-hero p {
+    font-size: 16px;
+  }
+  .form-group input, .form-group select, .form-group textarea {
+    font-size: 14px;
+  }
+  .contact-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

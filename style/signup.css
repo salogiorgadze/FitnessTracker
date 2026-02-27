@@ -1,0 +1,165 @@
+* {
+    font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+body {
+    background: #262c30;
+    margin: 0px;
+}
+#signup {
+    display: flex;
+    justify-content: center;
+    margin: 100px 500px 0px 570px;
+    padding: 10px;
+    width: 500px;
+    height: 600px;
+    border-radius: 15px;
+    background-color: #1f2428;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+#signup:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 35px 80px rgba(0, 0, 0, 0.8);
+}
+form {
+    padding: 10px 30px;
+}
+form h2 {
+    font-size: 50px;
+    text-align: center;
+    color: #cacaca;
+}
+form input {
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    width: 190px;
+    height: 40px;
+    background-color: rgb(57, 57, 57);
+    color: #272b2e;
+    text-align: center;
+}
+.username {
+    margin-top: 10px;
+    border-radius: 20px;
+}
+form input::placeholder {
+    font-size: 15px;
+    text-align: center;
+    color: rgb(160, 160, 160);
+}
+#email {
+    padding-left: 15px;
+    width: 395px;
+}
+#email::placeholder {
+    text-align: center;
+}
+form textarea {
+    width: 390px;
+    margin: 11px;
+    background-color: rgb(57, 57, 57);
+    border-radius: 15px;
+    border: none;
+    color: rgb(160, 160, 160);
+    text-align: center;
+    padding: 10px;
+    font-size: 15px;
+}
+form textarea::placeholder {
+    font-size: 15px;
+    color: rgb(160, 160, 160);
+    text-align: center;
+}
+#file {
+    margin: 10px;
+    width: 400px;
+    height: 40px;
+    background-color: rgb(57, 57, 57);
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    border: none;
+    padding-left: 10px;
+}
+input[type="file"]::file-selector-button {
+    background-color: rgb(57, 57, 57);
+    border: none;
+    color: rgb(160, 160, 160);
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 0 10px;
+}
+#submit {
+    background-color: #5c5c5c;
+    width: 410px;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 16px;
+    border-radius: 12px;
+    padding: 12px 0;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;  
+}
+
+#submit:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    background-color: #0d0d0d;
+}
+
+.toast {
+    position: fixed;
+    margin-top: 50px;
+    margin-left: 53%;
+    transform: translateX(-50%);
+    background: #1f2428;
+    color: white;
+    padding: 20px 24px;
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    max-width: 500px;
+    width: 90%;
+    box-shadow: 0 10px 40px rgba(184, 184, 184, 0.2);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 1000;
+}
+.toast.show {
+    opacity: 1;
+}
+.toast button {
+    border: none;
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+    color: #1c413e;
+    width: 90px;
+}
+@media screen and (max-width: 1024px) {
+  #signup {
+    width: 80%;
+    margin: 50px auto;
+    height: auto;
+    padding: 20px;
+  }
+  form input, form textarea, #email, #submit, #file {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  #signup {
+    width: 95%;
+    margin: 30px auto;
+    padding: 15px;
+  }
+  form h2 {
+    font-size: 32px;
+  }
+  form input, form textarea, #email, #submit, #file {
+    width: 100%;
+    font-size: 14px;
+  }
+}
